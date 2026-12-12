@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-exit 1
 # check_ledger.sh
 # Five-phase quality gate for the payment ledger project.
 # Every failed check adds one to the global "failures" counter.
